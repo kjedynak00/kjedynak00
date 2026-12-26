@@ -55,3 +55,4 @@ Currently learning **C# / .NET** and object-oriented programming at university.
 ### 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/kacper-jedynak/)
+[![Website](https://img.shields.io/badge/Website-kacperjedynak.pl-2EA44F?style=flat)](https://kacperjedynak.pl)
